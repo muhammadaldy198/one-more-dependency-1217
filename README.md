@@ -8,3 +8,4 @@ One line, 117 characters: "I only need one more dependency:
 left-pad's cousin, which installs 412 packages to tell me
 if a number is even." Install bloat, transitive chain and
 the tiny helper in one punchline, inside the 200 gate.
+The number 412 is the joke: nobody audits the tree.
